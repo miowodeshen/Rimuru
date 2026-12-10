@@ -1,6 +1,7 @@
-# Track only the maintained mod's Lua code in this workspace.
+# Track the project README and the maintained mod's Lua source.
 /*
 !/.gitignore
+!/README.md
 !/rimuru_playable_test/
 /rimuru_playable_test/*
 !/rimuru_playable_test/rimuru_playtest/
