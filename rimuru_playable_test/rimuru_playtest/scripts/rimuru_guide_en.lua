@@ -1,0 +1,92 @@
+-- English guide pages in the same order as the Chinese source pages.
+return {
+    [[Rimuru, Tap the Great Sage key to switch between human and slime forms. In slime form you can inspect, pick up, and drop items, but cannot fight, gather, use tools, or fly.
+
+Right-click a target to devour it. Creatures must be below the devour health threshold. A stack of items yields one sample per action.
+
+After enough creatures are analyzed, the mimic wheel opens. Recorded forms remain available. Ordinary combat forms attack with twice their species' normal power. Flying creatures provide flight samples. Select an ability in the Great Sage panel to see how to obtain it.]],
+    [[Rimuru, Rimuru's true form is a slime. Neither form slips on ice. Ordinary hits still reduce Health, but the normal hit reaction does not interrupt actions, including attacks.
+
+This poise is not invulnerability: special control effects still apply. Slime form cannot attack directly. Return to human form to use the Dragon Demon Blade or combat magic.]],
+    [[Rimuru, Ice, ice cream, winter clothing, an Ice Staff, and other cold items raise Cold Resistance. At full rank the safe lower limit is the engine's -20°C limit; at 0°C or below, recover 1% max Health per second. Ice Hounds and Deerclops advance Freeze Immunity.
+
+Torches, charcoal, a Fire Staff, a Red Amulet, dragon scales, and other hot items raise Heat Resistance. At full rank the safe upper limit is 90°C; at 40°C or above, recover 1% max Health per second. Fire Hounds, Dragonfly, and Lavae advance Burn Immunity.
+
+Volt Goats, electrical items, batteries, and lightning rods provide electrical samples. Full immunity prevents damage and shock reactions, and Night Vision stays active after a hit. After recording Black Thunder, 1 magicule can restore 1 point of item durability or energy.]],
+    [[Rimuru, Devour 5 ordinary foods for Regeneration, 20 meat foods for Rapid Regeneration, and 50 cooked dishes for Accelerated Regeneration.
+
+Devour a Pigman for Rapid Gathering, a Cave Spider for Exoskeleton, a Snurtle for Magic Armor, and a Rock Lobster for Demon Lord Armor. These are passive body abilities; equipped armor is applied first. When body armor reduces a hit to zero, Rimuru speaks at most once every 5 seconds.
+
+Wet items, fish, and aquatic creatures provide water samples. Once analyzed, wetness no longer drains Sanity. At wetness 20, 50, and 80, gain movement, magicule, and Health recovery bonuses in turn. Spiders, rabbits, and moles provide Web Walking, Speed, and Night Vision.]],
+    [[The four skill branches can be developed in any order. Predator I raises the devour Health limit. II permanently raises max Health when devouring creatures. III allows eligible bosses. IV unlocks Area Resource Devour in slime form. V expands the Stomach to 50 normal slots.
+
+Great Sage I and II reduce sample requirements to 75% and 50%. III enables special magic analysis. IV unlocks Autopilot Combat. V unlocks Absolute Calm and Thought Acceleration.
+
+Stomach Space starts with 9 slots. I expands it to 15, II to 30, III stops spoilage, IV reverses food spoilage, and V repairs damaged durable items. The Dragon Demon Blade socket is a separate slot.
+
+Oath I unlocks Monster Naming and Summoning. II through V raise the roster and active limits; IV permits bosses and giants. VI is not yet available.]],
+    [[Rimuru, Predator IV adds a slime-only wheel on the magic key. Choose a point within 10 units to devour trees, rocks, plants, crops, and ground items within 10 units of that point, including player-grown resources. Each cast costs 50 magicules with no extra cooldown. Products enter the Stomach; overflow drops at the target point. Predator V expands normal storage to 50 slots across two pages, with at most 30 per page.
+
+Stomach IV restores food freshness at its normal spoilage rate in reverse. Stomach V restores 20% of maximum durability per game day to surviving weapons, armor, and tools. Fuel items do not recover. Items destroyed at zero durability cannot be restored.]],
+    [[Rimuru, Absolute Calm halves every negative Sanity change, including instant loss and ongoing drain. Rimuru's existing immunity to Sanity loss from food still applies.
+
+Toggle Thought Acceleration from the human magic wheel. Within radius 13, all creatures except Rimuru move and attack at about half speed, including allies, other players, and bosses. It costs 20 magicules per second. This local combat field does not change seasons, weather, or crop growth. Some boss skill timers may be unaffected.]],
+    [[Rimuru, Devour the Nightmare Werepig to awaken as a Demon Lord. Every Nightmare Werepig in the world has 10 times normal Health and 5 times normal attack. Awakening makes Rimuru's base unarmed attack 10 times and base speed 2 times their starting values; bonuses from rabbits and other sources still multiply afterward. Creatures below 1000 max Health cannot directly hurt Rimuru. Blocking such a hit triggers a distinct line, with a 5-second cooldown. Each sixth-rank branch still requires its first five ranks and a skill point.
+
+Predator VI, Beelzebuth, raises the devour threshold to 30% target Health or 500 Health. It adds Area Creature Devour to the slime wheel alongside the separate resource spell. Choose a point within 10 units; a dashed circle marks the radius-10 area. Each eligible creature is devoured separately and grants its normal recovery.]],
+    [[Rimuru, Great Sage VI, Raphael, reduces all magicule costs to one tenth. Thought Acceleration becomes Accelerated Thought, slowing other creatures' movement and attacks in range to 10% speed. After unlocking Raphael, devour a Lightflier to analyze Megiddo; each beam travels from a water droplet above the target down toward it.
+
+Stomach VI, Imaginary Space, creates a private black room for each Rimuru. Items and buildings may be placed there. Day and night, hunger, and spoilage continue normally. Outside rain and birds are hidden; ambient temperature stays at 21°C while body temperature follows normal rules. Recover 3% max Sanity per second inside. Cast again to return to the entry point; death or disconnection also returns you. After unlocking it, devour Klaus to analyze Teleport.]],
+    [[Rimuru, Use the magic key or the lower-left button to open the wheel. Black Thunder, Black Flame, Water-Ice Great Spear, and Megiddo are grouped under Elemental Magic. Open that submenu, then choose the spell and its direction or target point. Change the key in mod settings.
+
+Black Thunder requires Great Sage III, full Electrical Resistance, and one more lightning strike. It can recharge items by right-clicking.
+
+Black Flame requires Great Sage III, full Burn Immunity, and full Heat Resistance. Its line-shaped projectile has range 44.625, 60% of its former range.
+
+Water-Ice Great Spear requires Great Sage III and full Freeze Immunity, Cold Resistance, and Water Absorption. It deals impact damage first, then adds coldness toward each target's own freeze threshold; bosses may need more coldness.
+
+Recall Dragon Demon Blade costs 15 magicules. Tornado unlocks after devouring each seasonal boss once and costs 50.
+
+Megiddo unlocks by devouring a Lightflier after Raphael. By day, it automatically targets enemies within radius 20, firing twice per second at each; giants take three simultaneous beams. Each beam deals 100 + max magicules / 10 damage and costs 10 magicules before Raphael's discount. At dusk, damage halves and cost doubles. It cannot be used at night or underground.]],
+    [[Rimuru, Right-click the Dragon Demon Blade in inventory to inspect its one-slot gem socket. The gem is stored inside the blade across saves, and only one gem can work at a time. Insert a Red, Blue, or Purple Gem, or a Dragon Core. When replaced, the old gem returns to inventory or drops nearby if full.
+
+Red Gem adds max magicules / 100 fire damage on every hit and has a 25% chance to ignite. Blue Gem adds 3 coldness and leaves a Blue Gem Deer ice field, slowing enemies by 50% for 1 second after leaving. Rimuru ignores his own field. Only three blade-created ice fields may exist per world shard; a new one replaces the oldest. Purple Gem adds max magicules / 60 electrical damage.]],
+    [[Rimuru, Craft a Dragon Core from one each of the Red, Yellow, Blue, Purple, Orange, Green, and Iridescent Gems. Socketing it doubles the Dragon Demon Blade's physical and planar damage. Left-click attacks in a forward semicircle and has a 70% chance to launch one random piercing fire, ice, or lightning blade wave.
+
+Right-click an enemy or empty ground with empty hands to fire a wave. Held seeds and building items retain their normal planting and building actions. A right-click wave deals half the damage of a melee-triggered wave, reaches 26.775 units, and applies damage and elemental effects to every enemy it hits. Ice waves share the three-field limit.]],
+    [[Rimuru, Great Sage IV enables Autopilot Combat when a nearby enemy is hostile to Rimuru. Great Sage moves and attacks automatically with attack animations. Each direct hit has a 77% chance to deal double damage, and each incoming hit has a 77% chance to be dodged; floating text marks both. It costs 25 magicules per second while natural magicule recovery continues. Double-tap F or the same movement key to retake control. It also ends when enemies die, lose hostility, or magicules run out.
+
+Toggle Demon Lord Haki from the magic wheel. A dark purple ground pattern marks radius 15 and costs 10 magicules per second. The pattern can be hidden in mod settings while fear text remains visible. Devour a Naked Mole Bat for the first stage: enemies slow by 30%. Devour a shadow creature for the mature stage: enemies slow by 50%, with attack rate and damage halved. Devour Deerclops for the final stage: hostile and neutral creatures below 1000 max Health that are neither bosses nor giants flee at 20% normal speed. After leaving the field, only fleeing persists for 3 seconds. Stages may be skipped.]],
+    [[Rimuru, the Astral Stomach Bag is personal storage with 9 slots initially. Skills expand it to 15, 30, and eventually 50 slots across two pages. Stomach III stops spoilage, IV restores freshness, and V repairs surviving durable items. The Dragon Demon Blade has a separate labeled socket.
+
+The Dragon Demon Blade is unique and unbreakable. Its socket accepts Red, Blue, and Purple Gems or a Dragon Core. Great Sage's Guidebook records ability sources, items, and mimic forms. The Dragon Core is crafted in Rimuru's exclusive tab to empower the blade.
+
+The Demon Lord Chamber is one portable item with two separate rooms. Place its entrance on the surface to visit the Outer Chamber, or in the caves to visit the Inner Chamber. Each keeps its own chests, buildings, and ground items. The exit returns you to where you entered without a shard transfer. Pack it only when nobody is inside; if the item is lost, recall it for 15 magicules. The room camera stays centered.]],
+    [[Rimuru, While mimicking a boss, F makes an untargeted force attack. The boss skill key opens the complete skill wheel. Mouse buttons activate attack specials; the secondary key can also trigger the right-click special. Harmless actions such as alert, preen, and roar remain on the wheel.
+
+Deerclops has frost shock, repeated ice spikes, thrown ice spear, and intimidating roar. Bearger has ground slam, repeated swipes, drowsy roar, an alternate swipe, and a destructive charge. Moose/Goose has a damaging disarm call, gust attack, preen, alert, and glide. Dragonfly has a burning slam, fire breath, enraged flames, and Lavae summons.
+
+Special attack ranges and hit radii follow the original bosses; ordinary attacks retain this mod's range. Ice spikes, slams, gusts, and fire effects use their original sounds. Charged moves briefly stop movement. Damage gains an extra one tenth of current magicules; the form costs 1% max magicules per second.]],
+    string.format([[Rimuru, Rimuru starts with %d skill points, set in the mod configuration from 0 to 9. Every 3 vanilla points earned also grant 1 Oath insight, up to 5 extra points. With the default setting, all 23 available ranks can be purchased.
+
+Skill XP is stored by character in the player's profile, so XP earned in an older world may appear in a new one. Starting points do not stack each time. Use the skill-tree reset option to redistribute existing points.
+
+Predator, Great Sage, and Stomach Rank VI require the first five ranks, one available point, and Demon Lord awakening earned by devouring a Nightmare Werepig with this character. Oath Rank VI remains locked.]], TUNING.RIMURU_STARTING_SKILL_POINTS or 3),
+    [[Rimuru, if you switch characters through the Celestial Portal and later choose Rimuru again in the same world on the same account, I will restore your magicules, devour-derived maximum Health, analysis, and Oath roster. Skill experience and selected skills remain in the character profile. Progress does not transfer to another world or player. Carried equipment follows the game's normal character-swap rules.]],
+    [[Rimuru, after Oath I, choose Monster Naming in the slime-only magic wheel. Select an ownerless living creature at any current Health. The dialog shows the permanent max magicule cost, and the creature stops attacking while you enter its name. Type a name and choose a color. It enters the Imaginary Space roster; all players can see its colored name above it when summoned. Names allow up to 12 Chinese characters or 24 Latin letters.
+
+Naming permanently sacrifices ceil(target max Health / 10) maximum magicules while leaving at least one. Death never refunds them. Oath ranks I through V hold 5, 10, 20, 30, and 50 creatures; rank VI is locked. Oath IV permits bosses and giants.
+
+Open Summon Monster in the human wheel to browse, summon, recall, or open a species-specific command wheel. Summoning costs one tenth of the original naming sacrifice from current magicules. Raphael discounts summoning only. Combat-capable companions immediately defend Rimuru when attacked or when Rimuru attacks, then resume their previous orders. Bees and butterflies harvest mature bee boxes. Hounds hunt weaker prey. Pigmen, Merms, and Bunnymen collect, chop, and mine. Other eligible species can follow and stay. Right-click a companion to inspect its nine-slot bag. Once full, it transfers loot to Rimuru's 300-slot Void Chest in the private Imaginary Space. The chest has ten pages of 30 slots, shares its contents between the surface and caves, and gradually restores food freshness. If both bag and chest fill up, work stops and Rimuru is notified. A fallen companion drops its bag contents; recalling it saves the bag.
+
+Ranks I through III allow 3, 5, and 10 ordinary summons. IV allows either 15 ordinary creatures or one boss alone. V allows 30 ordinary, one boss plus 30 ordinary, or two to three bosses alone. A fallen companion is removed permanently. Living summons are recalled on death, disconnection, character swap, or surface/cave transfer; summon them again afterward.]],
+    [[Rimuru, after naming, a monster has three times its original maximum Health and base attack, and moves 30% faster. The permanent naming cost still uses its original Health. While stored in Imaginary Space, it heals 30% of its enhanced maximum Health per game day. Death still removes it from the roster forever.
+
+Follow accompanies you: combat-capable companions attack your current foe, and capable workers help chop or mine the same target when you work. Stay guards a radius of 25 world units around the command point and responds to threats against you or nearby buildings, without attacking neutral creatures first. Hunt, Chop, Mine, Collect, and Honey also remain within 25 units of their command point and will not follow you away. If you are attacked near their post, they stop working to defend you; a distant fight does not draw them away. Hounds use their native attack against weaker rabbits, gobblers, frogs, and similar prey. Loot from their kills goes straight into the nine-slot bag, then to the Void Chest if needed, instead of being eaten. Chop, Mine, and Collect automatically recall after five uninterrupted seconds without a target. Hunt, Stay, and Honey wait at the post. Combat and blocked storage do not start the recall timer.
+
+Notice: creatures go dormant when no player is close enough. Harvesting and hunting pause, then resume when a player returns. The screen edge is not the dormancy boundary; the game determines the distance.]],
+    [[Rimuru, after choosing Teleport, drag the map with the left mouse button and right-click an explored, safe point on the same shard to travel there. The base cost is 200 magicules. Teleport is unavailable inside Imaginary Space.
+
+With a Dragon Core socketed in the blade, open Blade Element in the human magic wheel. Choose Random, Fire, Ice, or Lightning for free. The choice applies to both the 70% melee-triggered blade wave and the guaranteed right-click wave. It does not change damage or range. Your choice is saved on the blade, even when the Dragon Core is removed; it takes effect again when you socket the core.]],
+    "Rimuru, Oath I unlocks one Lumberyard Kit costing 4 Boards, 2 Rope, and 12 Logs. Its footprint is 36 by 28 world units, with work radius 23. Yards cannot overlap. Nearby grass and trees are allowed; keep the central sign clear, and avoid buildings, water, or holes inside the footprint.\n\nNo walls, fences, or gates are generated. Build and dismantle your own boundary if desired. Right-click the sign to assign up to five Pigmen, Merms, or Bunnymen, inspect bags, retrieve members, or collect into your Void Chest. Production: Lumber also selects your nearby yard. Members use the ordinary summon quota. The yard replenishes two mature evergreens per member daily, up to ten, only at unoccupied planting positions. Dormant output is 3 Logs and 2 Pinecones per member per game day. Full bags stop production and discard excess time.\n\nMembers remain through disconnection, death, character changes, and shard travel. Return as Rimuru on the same account to collect them. Critical wounds recall assigned members for 30% maximum Health healing per game day, independent of owner presence; work resumes at full Health. Retrieve members before dismantling the sign. Previously crafted kits refund their boundary ingredients on deployment. Existing old walls are preserved as ordinary independent walls.",
+}

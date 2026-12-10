@@ -1,0 +1,12 @@
+# Track only the maintained mod's Lua code in this workspace.
+/*
+!/.gitignore
+!/rimuru_playable_test/
+/rimuru_playable_test/*
+!/rimuru_playable_test/rimuru_playtest/
+/rimuru_playable_test/rimuru_playtest/*
+!/rimuru_playable_test/rimuru_playtest/*.lua
+!/rimuru_playable_test/rimuru_playtest/scripts/
+/rimuru_playable_test/rimuru_playtest/scripts/**
+!/rimuru_playable_test/rimuru_playtest/scripts/**/
+!/rimuru_playable_test/rimuru_playtest/scripts/**/*.lua

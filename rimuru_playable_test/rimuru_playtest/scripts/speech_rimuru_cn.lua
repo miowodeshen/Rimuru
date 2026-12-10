@@ -1,0 +1,50 @@
+local L = require "rimuru_locale"
+-- 利姆鲁专属中文台词。
+-- 未列出的顶层字段由 modmain 继承 STRINGS.CHARACTERS.GENERIC，
+-- 因而会自动采用玩家当前语言的原版通用台词。
+return {
+    ACTIONFAIL_GENERIC = L("《告。当前行动无法执行。》"),
+    ANNOUNCE_COLD = L("这个身体不会冻坏，但寒冷还是会影响行动。"),
+    ANNOUNCE_HOT = L("温度过高。需要尽快降温。"),
+    ANNOUNCE_HUNGRY = L("看来史莱姆也不能完全忽略能量补充。"),
+    ANNOUNCE_CHARLIE = L("黑暗里有某种存在……大贤者，开始解析。"),
+    ANNOUNCE_CHARLIE_ATTACK = L("刚才的攻击无法捕捉……真麻烦。"),
+    ANNOUNCE_CRAFTING_FAIL = L("《告。必要素材不足。》"),
+    ANNOUNCE_DEERCLOPS = L("这个反应……附近有大型个体。"),
+    ANNOUNCE_CAVEIN = L("《警告。上方结构正在崩塌。》"),
+    ANNOUNCE_TORCH_OUT = L("火焰熄灭了。先确保视野吧。"),
+    ANNOUNCE_DUSK = L("快入夜了，得提前准备。"),
+    ANNOUNCE_NIGHT = L("夜晚降临。保持警戒。"),
+    ANNOUNCE_RAIN = L("下雨了吗？这种程度不会影响史莱姆。"),
+    ANNOUNCE_WET = L("身体吸收了不少水分……稍微有点沉。"),
+    ANNOUNCE_HOUNDS = L("《警告。检测到复数敌对反应正在接近。》"),
+    ANNOUNCE_LOWRESEARCH = L("《告。现有知识不足以解析该构造。》"),
+    ANNOUNCE_INV_FULL = L("胃袋以外的随身空间已经装满了。"),
+    ANNOUNCE_LIGHTNING_DAMAGE_AVOIDED = L("《告。雷击已成功规避。》"),
+    ANNOUNCE_EAT = {
+        GENERIC = L("味道已经记录。"),
+        PAINFUL = L("这应该不能算食物吧……"),
+        SPOILED = L("解析结果：已经变质。"),
+        STALE = L("口感不怎么样。"),
+        INVALID = L("这个无法直接食用。"),
+    },
+    DESCRIBE = {
+        GENERIC = L("《告。目标信息不足，建议进一步观察。》"),
+        NOTHING = L("这里没有可解析的对象。"),
+        RIMURU_STOMACH_SPACE = L("从原本的世界一同带来的胃袋终端。里面连接着独立空间。"),
+        RIMURU_SWORD = L("神话级武器，永不损坏的刀。"),
+        ICE = L("结构很简单，但可以用来解析低温与冰冻。"),
+        TORCH = L("吞噬足够多的样本，或许能构筑燃烧免疫。"),
+        BLUEAMULET = L("持续释放低温的护符，可以解析。"),
+        ICEHAT = L("低温效果很强，不过戴起来似乎不太舒服。"),
+        HEATROCK = L("会储存温度的石头，值得解析。"),
+        PLAYER = {
+            GENERIC = L("你好，%s。"),
+            ATTACKER = L("%s，先冷静下来。"),
+            MURDERER = L("危险个体确认。必须阻止%s。"),
+            REVIVER = L("谢谢你，%s。"),
+            GHOST = L("%s的灵魂还在，应该能救回来。"),
+            FIRESTARTER = L("%s，这场火是你放的吗？"),
+        },
+    },
+}
